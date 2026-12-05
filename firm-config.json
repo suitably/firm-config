@@ -7,7 +7,11 @@
   "patrol_audits_per_run": 2,
   "patrol_max_open": 15,
   "patrol_kinds": ["design", "logic", "effort-signal", "ux-antipatterns", "interaction-design", "information-architecture", "error-handling", "adaptive-ux", "fluency", "performance", "testing", "concurrency", "i18n"],
+  "patrol_only_listed": false,
   "repo_patrol_kinds": {
+    "taberna": ["@default"],
+    "cirro": ["@default"],
+    "mirage": ["@default"],
     "nauta": ["@default", "security"],
     "ephyra": ["@default", "security"],
     "pulsus": ["@default", "security", "database"],

@@ -26,6 +26,7 @@ by the owner: the firm's bot account has write access to every `nexumia-de` repo
 | `patrol_max_open` | No new audit for a repository with this many open audit issues (1–100) |
 | `patrol_kinds` | Default review domains; the daily review rotates through them per repository |
 | `repo_patrol_kinds` | Per repository its own list; `"@default"` stands for `patrol_kinds`. A repository listed here is audited even without a user interface (never phone / upstream-only repositories) |
+| `patrol_only_listed` | `true`: the daily review only audits repositories listed in `repo_patrol_kinds`. `false`: every repository with a user interface (plus the listed ones). A repository with `[]` in `repo_patrol_kinds` is never audited (its issues and PRs are still worked) |
 | `domain_models` | Model/effort per domain: `{"testing": {"model": "sonnet", "effort": "medium"}}`; unlisted domains use `task_models.audit` / `task_efforts.audit` |
 | `domain_labels` | Label of the issues an audit files, per domain; others get `domain_default_label` |
 | `domain_default_label` | Label for domains not in `domain_labels` |
