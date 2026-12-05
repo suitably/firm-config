@@ -9,7 +9,7 @@ by the owner: the firm's bot account has write access to every `nexumia-de` repo
 
 - Only the keys below are taken. Anything else (trusted authors, sensitive paths, auto-merge bots, tokens,
   profiles, budget) stays local on CT 115 and is ignored here (the firm logs which keys it ignored).
-- Keys starting with `_` are comments.
+- Keys starting with `_` are comments. A key you delete falls back to the local value on CT 115.
 - A broken file (invalid JSON, wrong type) is rejected as a whole: the firm keeps the last good version and
   opens a `firm-alert` issue in nexumia-de/phosh-toolkit. Unknown review domains are skipped with an alert.
 - `"enabled": false` pauses the firm. It cannot re-enable a firm that was paused locally.
