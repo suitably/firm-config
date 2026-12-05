@@ -13,7 +13,7 @@
   },
   "patrol_audits_per_run": 2,
   "patrol_max_open": 15,
-  "patrol_only_listed": false,
+  "patrol_repos": [],
   "patrol_kinds": ["design", "logic", "effort-signal", "ux-antipatterns", "interaction-design", "information-architecture", "error-handling", "adaptive-ux", "fluency", "performance", "testing", "concurrency", "i18n"],
   "repo_patrol_kinds": {
     "taberna": ["@default"],
