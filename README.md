@@ -1,0 +1,41 @@
+# firm-config
+
+Owner-editable settings of the Agent Canvas "software firm" (automations on CT 115). The firm reads
+`firm-config.json` from `main` on every run (dispatcher every 15 min, daily review 06:00) and lays it over its
+local `config.json`. Edit it on GitHub (web or app) — no terminal needed. Keep this repository writable only
+by the owner: the firm's bot account has write access to every `nexumia-de` repository, not to this one.
+
+## Rules
+
+- Only the keys below are taken. Anything else (trusted authors, sensitive paths, auto-merge bots, tokens,
+  profiles, budget) stays local on CT 115 and is ignored here (the firm logs which keys it ignored).
+- Keys starting with `_` are comments.
+- A broken file (invalid JSON, wrong type) is rejected as a whole: the firm keeps the last good version and
+  opens a `firm-alert` issue in nexumia-de/phosh-toolkit. Unknown review domains are skipped with an alert.
+- `"enabled": false` pauses the firm. It cannot re-enable a firm that was paused locally.
+
+## Keys
+
+| Key | Meaning |
+|---|---|
+| `enabled` | `false` pauses the firm |
+| `repos` | Whitelist of repositories (`name` or `owner/name`). Empty: every org repository except `skip_repos` |
+| `skip_repos` | Repositories the firm leaves alone (only when `repos` is empty) |
+| `priority_labels` | Issues with these labels first, in this order, then the oldest |
+| `patrol_audits_per_run` | Audits the daily review queues (1–10), each for another repository |
+| `patrol_max_open` | No new audit for a repository with this many open audit issues (1–100) |
+| `patrol_kinds` | Default review domains; the daily review rotates through them per repository |
+| `repo_patrol_kinds` | Per repository its own list; `"@default"` stands for `patrol_kinds`. A repository listed here is audited even without a user interface (never phone / upstream-only repositories) |
+| `domain_models` | Model/effort per domain: `{"testing": {"model": "sonnet", "effort": "medium"}}`; unlisted domains use `task_models.audit` / `task_efforts.audit` |
+| `domain_labels` | Label of the issues an audit files, per domain; others get `domain_default_label` |
+| `domain_default_label` | Label for domains not in `domain_labels` |
+| `task_models`, `task_efforts` | Model/effort per kind of work (`review`, `implement`, `audit`, `prepare`, `hard`); merged into the local values, so one key is enough. Models: `opus`, `sonnet`, `fable`, `haiku`; efforts: `low`, `medium`, `high`, `xhigh`, `max` |
+
+## Review domains
+
+- Own: `design` (runs the app, screenshots, walks through the main tasks), `logic` (proven faults in thinking).
+- RepoLens domains ([TheMorpheus407/RepoLens](https://github.com/TheMorpheus407/RepoLens), e.g. `ux-antipatterns`,
+  `interaction-design`, `information-architecture`, `adaptive-ux`, `effort-signal`, `fluency`, `hedonic`,
+  `error-handling`, `performance`, `testing`, `concurrency`, `i18n`, `security`, `database`, `frontend`,
+  `design-system`). The RepoLens copy on CT 115 is only updated by hand: `firm-repolens --dry-run` shows what is new,
+  `firm-repolens` takes it, `firm-repolens --list` lists every domain.

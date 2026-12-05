@@ -1,0 +1,52 @@
+{
+  "_comment": "Owner-editable settings of the Agent Canvas firm. Read on every run; see README.md for the keys.",
+  "enabled": true,
+  "repos": [],
+  "skip_repos": ["homepage", "culina", "mixtura", "materia", "emptio"],
+  "priority_labels": ["bug", "design"],
+  "patrol_audits_per_run": 2,
+  "patrol_max_open": 15,
+  "patrol_kinds": ["design", "logic", "effort-signal", "ux-antipatterns", "interaction-design", "information-architecture", "error-handling", "adaptive-ux", "fluency", "performance", "testing", "concurrency", "i18n"],
+  "repo_patrol_kinds": {
+    "nauta": ["@default", "security"],
+    "ephyra": ["@default", "security"],
+    "pulsus": ["@default", "security", "database"],
+    "pensum": ["@default", "database"],
+    "vestigia": ["@default", "database"],
+    "domus": ["design", "logic", "frontend", "security", "ux-antipatterns", "interaction-design", "error-handling", "performance", "testing", "design-system", "i18n"],
+    "quest-arc": ["design", "logic", "frontend", "effort-signal", "ux-antipatterns", "testing", "i18n"],
+    "suitably/LocalGameGalaxy": ["design", "logic", "frontend", "security", "error-handling", "performance", "testing"],
+    "tabularium": ["logic", "security", "error-handling", "testing"],
+    "phosh-toolkit": ["logic", "testing", "design-system"]
+  },
+  "domain_models": {
+    "testing": {"model": "sonnet"},
+    "performance": {"model": "sonnet"}
+  },
+  "domain_labels": {
+    "ux-antipatterns": "design",
+    "interaction-design": "design",
+    "information-architecture": "design",
+    "adaptive-ux": "design",
+    "visual-design": "design",
+    "design-system": "design",
+    "effort-signal": "design",
+    "fluency": "design",
+    "hedonic": "design"
+  },
+  "domain_default_label": "bug",
+  "task_models": {
+    "review": "opus",
+    "implement": "sonnet",
+    "audit": "opus",
+    "prepare": "sonnet",
+    "hard": "fable"
+  },
+  "task_efforts": {
+    "review": "high",
+    "implement": "high",
+    "audit": "high",
+    "prepare": "medium",
+    "hard": "xhigh"
+  }
+}
