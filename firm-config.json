@@ -3,6 +3,8 @@
   "enabled": true,
   "repos": [],
   "skip_repos": ["homepage", "culina", "mixtura", "materia", "emptio"],
+  "prio_label": "prio",
+  "owner_first": true,
   "priority_labels": ["bug", "design"],
   "task_models": {
     "review": "opus/high",

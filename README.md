@@ -21,7 +21,9 @@ by the owner: the firm's bot account has write access to every `nexumia-de` repo
 | `enabled` | `false` pauses the firm |
 | `repos` | Whitelist of repositories (`name` or `owner/name`). Empty: every org repository except `skip_repos` |
 | `skip_repos` | Repositories the firm leaves alone (only when `repos` is empty) |
-| `priority_labels` | Issues with these labels first, in this order, then the oldest |
+| `prio_label` | An issue with this label is worked next (after open pull requests), before everything else. Create the label in the repository once (Issues → Labels) |
+| `owner_first` | `true`: issues you wrote yourself come before the firm's own findings (audits) |
+| `priority_labels` | Then issues with these labels, in this order, then the oldest. Order overall: open PRs → `prio_label` → your own issues → firm findings; within each group `priority_labels`, then age |
 | `patrol_audits_per_run` | Audits the daily review queues (1–10), each for another repository |
 | `patrol_max_open` | No new audit for a repository with this many open audit issues (1–100) |
 | `patrol_kinds` | Default review domains; the daily review rotates through them per repository |
