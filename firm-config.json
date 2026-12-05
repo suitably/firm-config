@@ -36,7 +36,7 @@
   },
   "labels": {
     "bug": ["logic", "error-handling", "concurrency", "security", "database"],
-    "design": ["design", "effort-signal", "fluency", "hedonic", "ux-antipatterns", "interaction-design", "information-architecture", "adaptive-ux", "visual-design", "design-system"],
-    "enhancement": ["testing", "i18n", "performance", "frontend"]
+    "design": ["design", "effort-signal", "fluency", "hedonic", "ux-antipatterns", "interaction-design", "information-architecture", "adaptive-ux", "visual-design"],
+    "enhancement": ["testing", "i18n", "performance", "frontend", "design-system"]
   }
 }
