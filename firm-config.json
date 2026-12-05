@@ -35,7 +35,8 @@
     "performance": "sonnet"
   },
   "labels": {
+    "bug": ["logic", "error-handling", "concurrency", "security", "database"],
     "design": ["design", "effort-signal", "fluency", "hedonic", "ux-antipatterns", "interaction-design", "information-architecture", "adaptive-ux", "visual-design", "design-system"],
-    "bug": ["logic", "error-handling", "performance", "testing", "concurrency", "i18n", "security", "database", "frontend"]
+    "enhancement": ["testing", "i18n", "performance", "frontend"]
   }
 }
