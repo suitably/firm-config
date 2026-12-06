@@ -16,7 +16,7 @@
   "patrol_audits_per_run": 3,
   "max_parallel": 2,
   "patrol_max_open": 15,
-  "patrol_repos": [],
+  "patrol_repos": ["suitably/LocalGameGalaxy"],
   "patrol_kinds": ["design", "logic", "effort-signal", "ux-antipatterns", "interaction-design", "information-architecture", "error-handling", "adaptive-ux", "fluency", "performance", "testing", "concurrency", "i18n"],
   "repo_patrol_kinds": {
     "taberna": ["@default"],
