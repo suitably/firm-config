@@ -17,6 +17,7 @@
   "max_parallel": 2,
   "patrol_max_open": 15,
   "patrol_repos": ["suitably/LocalGameGalaxy"],
+  "_audits_paused": "No audits anywhere until the backlog is clean: patrol_repos names only LocalGameGalaxy and its domain list is []. To resume, put this list back into repo_patrol_kinds: [\"design\", \"logic\", \"frontend\", \"security\", \"error-handling\", \"performance\", \"testing\"]",
   "patrol_kinds": ["design", "logic", "effort-signal", "ux-antipatterns", "interaction-design", "information-architecture", "error-handling", "adaptive-ux", "fluency", "performance", "testing", "concurrency", "i18n"],
   "repo_patrol_kinds": {
     "taberna": ["@default"],
@@ -29,7 +30,7 @@
     "vestigia": ["@default", "database"],
     "domus": ["design", "logic", "frontend", "security", "ux-antipatterns", "interaction-design", "error-handling", "performance", "testing", "design-system", "i18n"],
     "quest-arc": ["design", "logic", "frontend", "effort-signal", "ux-antipatterns", "testing", "i18n"],
-    "suitably/LocalGameGalaxy": ["design", "logic", "frontend", "security", "error-handling", "performance", "testing"],
+    "suitably/LocalGameGalaxy": [],
     "tabularium": ["logic", "security", "error-handling", "testing"],
     "phosh-toolkit": ["logic", "testing", "design-system"]
   },
