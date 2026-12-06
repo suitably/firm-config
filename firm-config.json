@@ -8,7 +8,7 @@
   "priority_labels": ["bug", "design"],
   "task_models": {
     "review": "opus/high",
-    "implement": "sonnet/high",
+    "implement": "opus/high",
     "audit": "opus/high",
     "prepare": "sonnet/medium",
     "hard": "fable/xhigh"
