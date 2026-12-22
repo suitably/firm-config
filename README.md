@@ -24,6 +24,10 @@ by the owner: the firm's bot account has write access to every `nexumia-de` repo
 | `prio_label` | An issue with this label is worked next (after open pull requests), before everything else. Create the label in the repository once (Issues → Labels) |
 | `owner_first` | `true`: issues you wrote yourself come before the firm's own findings (audits) |
 | `priority_labels` | Then issues with these labels, in this order, then the oldest. Order overall: open PRs → `prio_label` → your own issues → firm findings; within each group `priority_labels`, then age |
+| `max_parallel` | Conversations running on the firm's own server at the same time (1–3), never two in one repository |
+| `run_on` | Where the work runs: `"local"` (the firm's server), `"cloud"` (Claude Code cloud sessions; what the cloud cannot take runs on the server), `"both"` (server first, then cloud). Needs a cloud routine stored with `firm-account cloud`; without one everything runs locally |
+| `cloud_repos` | Repositories that may run in the cloud. They must also be attached to the routine at claude.ai/code/routines |
+| `cloud_max_parallel` | Cloud sessions at the same time (1–5), on top of `max_parallel`. They use the same Claude subscription limits |
 | `patrol_audits_per_run` | Audits the daily review queues (1–10), each for another repository |
 | `patrol_max_open` | No new audit for a repository with this many open audit issues (1–100) |
 | `patrol_kinds` | Default review domains; the daily review rotates through them per repository |
