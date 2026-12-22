@@ -20,7 +20,7 @@
   "max_parallel": 2,
   "run_on": "cloud",
   "cloud_max_parallel": 3,
-  "cloud_repos": ["domus", "vestigia", "taberna", "quest-arc", "nauta", "pensum", "ephyra", "mirage", "pulsus", "cirro", "phosh-toolkit", "reperio", "fp6-settings", "tabularium", "phosh-apps", "aports", "android_translation_layer", "art_standalone", "bionic_translation", "nuntius"],
+  "cloud_repos": ["domus", "vestigia", "taberna", "quest-arc", "nauta", "pensum", "ephyra", "mirage", "pulsus", "cirro", "phosh-toolkit", "reperio", "fp6-settings", "tabularium", "phosh-apps", "aports", "android_translation_layer", "art_standalone", "bionic_translation", "nuntius", "suitably/LocalGameGalaxy"],
   "patrol_max_open": 15,
   "patrol_repos": ["suitably/LocalGameGalaxy"],
   "_audits_paused": "No audits anywhere until the backlog is clean: patrol_repos names only LocalGameGalaxy and its domain list is []. To resume, put this list back into repo_patrol_kinds: [\"design\", \"logic\", \"frontend\", \"security\", \"error-handling\", \"performance\", \"testing\"]",
