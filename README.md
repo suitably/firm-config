@@ -31,7 +31,7 @@ by the owner: the firm's bot account has write access to every `nexumia-de` repo
 | `max_parallel` | Conversations running on the firm's own server at the same time (1–3), never two in one repository |
 | `run_on` | Where the work runs: `"local"` (the firm's server), `"cloud"` (only Claude Code cloud sessions; the server just hands out the work, what the cloud cannot take waits or raises a `firm-alert`), `"both"` (server first, then cloud; what the cloud cannot take runs on the server). Needs a cloud routine stored with `firm-account cloud` |
 | `cloud_repos` | Repositories that may run in the cloud. They must also be attached to the routine at claude.ai/code/routines |
-| `cloud_max_parallel` | Cloud sessions at the same time (1–5), on top of `max_parallel` with `both`. They use the same Claude subscription limits; at the limit the firm waits for the reset by itself. Model and effort are those of the routine, not `task_models` |
+| `cloud_max_parallel` | Cloud sessions at the same time (1–10), on top of `max_parallel` with `both`. They use the same Claude subscription limits; at the limit the firm waits for the reset by itself. Model and effort are those of the routine, not `task_models` |
 | `patrol_audits_per_run` | Audits the daily review queues (1–10), each for another repository |
 | `patrol_max_open` | No new audit for a repository with this many open audit issues (1–100) |
 | `patrol_kinds` | Default review domains; the daily review rotates through them per repository |
