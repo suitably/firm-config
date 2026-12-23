@@ -22,9 +22,9 @@
   "cloud_max_parallel": 8,
   "cloud_repos": ["domus", "vestigia", "taberna", "quest-arc", "nauta", "pensum", "ephyra", "mirage", "pulsus", "cirro", "phosh-toolkit", "reperio", "fp6-settings", "tabularium", "phosh-apps", "aports", "android_translation_layer", "art_standalone", "bionic_translation", "nuntius", "suitably/LocalGameGalaxy"],
   "patrol_max_open": 15,
-  "patrol_repos": [],
+  "patrol_repos": ["suitably/LocalGameGalaxy"],
   "patrol_only_listed": true,
-  "_audits": "Audits run again since 2026-12-23 (owner): 3 per day, only in the repositories listed in repo_patrol_kinds, user-facing domains only (no testing, performance, maintainability, documentation). LocalGameGalaxy is audited again too (owner, 2026-12-23).",
+  "_audits": "Audits since 2026-12-23 (owner): 3 per day, only in LocalGameGalaxy (patrol_repos), with every domain that fits it. To audit the other apps again set patrol_repos to []: then every repository listed in repo_patrol_kinds is audited with its list (user-facing domains only).",
   "patrol_kinds": ["design", "logic", "ux-antipatterns", "interaction-design", "error-handling", "adaptive-ux"],
   "repo_patrol_kinds": {
     "taberna": ["@default"],
@@ -39,7 +39,7 @@
     "vestigia": ["@default", "database"],
     "domus": ["design", "logic", "frontend", "security", "ux-antipatterns", "interaction-design", "error-handling"],
     "quest-arc": ["design", "logic", "frontend", "ux-antipatterns", "interaction-design", "error-handling"],
-    "suitably/LocalGameGalaxy": ["design", "logic", "frontend", "security", "ux-antipatterns", "interaction-design", "error-handling"],
+    "suitably/LocalGameGalaxy": ["design", "logic", "frontend", "security", "ux-antipatterns", "interaction-design", "error-handling", "concurrency", "adaptive-ux", "information-architecture", "visual-design", "fluency", "effort-signal", "hedonic", "i18n", "performance", "testing", "architecture", "api-design"],
     "tabularium": ["logic", "security", "error-handling"],
     "phosh-toolkit": ["logic"]
   },
