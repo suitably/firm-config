@@ -24,7 +24,7 @@
   "patrol_max_open": 15,
   "patrol_repos": [],
   "patrol_only_listed": true,
-  "_audits": "Audits run again since 2026-12-23 (owner): 3 per day, only in the repositories listed in repo_patrol_kinds, user-facing domains only (no testing, performance, maintainability, documentation). LocalGameGalaxy stays paused ([]); its old list was [\"design\", \"logic\", \"frontend\", \"security\", \"error-handling\", \"performance\", \"testing\"].",
+  "_audits": "Audits run again since 2026-12-23 (owner): 3 per day, only in the repositories listed in repo_patrol_kinds, user-facing domains only (no testing, performance, maintainability, documentation). LocalGameGalaxy is audited again too (owner, 2026-12-23).",
   "patrol_kinds": ["design", "logic", "ux-antipatterns", "interaction-design", "error-handling", "adaptive-ux"],
   "repo_patrol_kinds": {
     "taberna": ["@default"],
@@ -39,7 +39,7 @@
     "vestigia": ["@default", "database"],
     "domus": ["design", "logic", "frontend", "security", "ux-antipatterns", "interaction-design", "error-handling"],
     "quest-arc": ["design", "logic", "frontend", "ux-antipatterns", "interaction-design", "error-handling"],
-    "suitably/LocalGameGalaxy": [],
+    "suitably/LocalGameGalaxy": ["design", "logic", "frontend", "security", "ux-antipatterns", "interaction-design", "error-handling"],
     "tabularium": ["logic", "security", "error-handling"],
     "phosh-toolkit": ["logic"]
   },
