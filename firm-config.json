@@ -5,7 +5,7 @@
   "paused": false,
   "enabled": false,
   "repos": [],
-  "skip_repos": ["homepage", "culina", "mixtura", "materia", "emptio"],
+  "skip_repos": ["homepage", "culina", "mixtura", "materia", "emptio", "semita"],
   "prio_label": "prio",
   "owner_first": true,
   "priority_labels": ["bug", "design"],
